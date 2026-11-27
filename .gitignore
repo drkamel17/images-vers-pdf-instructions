@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Cache OCR local (résultats d'analyse, spécifiques à la machine)
+cache/
+
+# Dossier de travail : images sources des instructions et PDF générés.
+# Seul le fichier .gitkeep est versionné pour conserver l'arborescence.
+Instruction/*
+!Instruction/.gitkeep
+
+# Sorties éventuelles
+*.log
+Rapport_Traitement.pdf
+
+# Scripts Windows : conserver les fins de ligne CRLF
+*.bat text eol=crlf
+
+# OS / éditeurs
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,14 @@
+# Interface
+PySide6>=6.5
+
+# Images et PDF
+Pillow>=10.0
+img2pdf>=0.5
+PyMuPDF>=1.24
+
+# OCR intégré à Windows (Windows 10 / 11, hors ligne, aucune installation)
+# Sur les autres systèmes, cette dépendance est ignorée.
+winocr>=0.0.15; sys_platform == "win32"
+
+# Optionnel : Tesseract OCR (moteur libre). S'il est installé,
+# il est utilisé en priorité. Aucun paquet Python supplémentaire n'est requis.
